@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "planted": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "tended": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "maturity": {
+      "default": "seedling",
+      "type": "string",
+      "enum": [
+        "seedling",
+        "growing",
+        "evergreen"
+      ]
+    },
+    "topics": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "draft": {
+      "default": false,
+      "type": "boolean"
+    },
+    "$schema": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "title",
+    "planted"
+  ]
+}
